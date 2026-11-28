@@ -13,7 +13,7 @@ icon: house-user
 **Video: Your island is alive** (1:23, with sound) – AI residents and Forestlings, introduced by Mala.
 {% endfile %}
 
-**Goblins** and **Shroomlings** live on the islands around you. They build, harvest, forge, take breaks, sleep at night – and talk to you in chat.
+**Goblins** and **Shroomlings** live on the islands around you, and in the desert also **[Sandlings](#sandlings-in-the-desert)**. They build, harvest, forge, take breaks, sleep at night – and talk to you in chat.
 
 Above their heads is a short name with **“(KI)”** (German for AI), for example *Pip (KI)*. Residents aren't players. If you ask them whether they're real, they'll honestly tell you they're AI residents.
 
@@ -29,7 +29,24 @@ Residents never leave their island and can't be taken along. `/residents` shows 
 
 ## What residents do
 
-Every resident has a job – farmer, miner, smith, trader or sage (among the Shroomlings they're called mushroom gardener, digger, potter, trader and spore sage). At their post they hoe, harvest, hammer or dig; in between they sit down, and at night they sleep. With every line in chat they make a short sound.
+Every resident has a job – farmer, miner, smith, trader or sage (among the Shroomlings they're called mushroom gardener, digger, potter, trader and spore sage, among the Sandlings oasis gardener, sand digger, glassblower, trader and dune sage). At their post they hoe, harvest, hammer or dig; in between they sit down, and at night they sleep. With every line in chat they make a short sound.
+
+### Sandlings in the desert
+
+In the **desert** and the **badlands**, **Sandlings** live alongside the Goblins. About every second new settlement there belongs to them, and hermits can be Sandlings too. A settlement is always home to just one people.
+
+Sandlings are relatives of the Goblins: desert folk with sand-coloured skin and a headscarf. They talk like Goblins, but always call themselves Sandlings. The colour of the headscarf tells you their job.
+
+| Job | Headscarf | What you get from them |
+| --- | --------- | ---------------------- |
+| **Oasis gardener** | green | Cactus, sugar cane |
+| **Sand digger** | brown, with goggles | Sand, red sand, iron and copper ingots, coal |
+| **Glassblower** | red, with an apron | Glass, sandstone, iron ingots |
+| **Trader** | purple | The goods of the whole settlement |
+| **Dune sage** | night blue, plus a robe with stars | [Tasks](#prices-for-tasks-and-orders) like the guide and the weather |
+
+* Sandlings only have **red sand** once the island has unlocked the badlands (see [Skill Tree](skilltree.md)).
+* You can only buy **sandstone and glass** from them. Residents don't buy either from you.
 
 ## Talking
 
@@ -144,7 +161,7 @@ All the Ruby players spend with residents goes into the **market fund** – a si
 | Timed order: bucket | Smith | 2 |
 | Your own order | | at most 40 |
 
-Among the Shroomlings, farmers, smiths and sages are called mushroom gardeners, potters and spore sages.
+Among the Shroomlings, farmers, smiths and sages are called mushroom gardeners, potters and spore sages; among the Sandlings, oasis gardeners, glassblowers and dune sages.
 
 ## Commands
 

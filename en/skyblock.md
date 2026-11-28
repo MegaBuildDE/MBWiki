@@ -56,7 +56,7 @@ The new biome appears in the next area you explore – with new resources, anima
 | [ChestShops](chestshop.md) | Trade for Ruby with a sign and a chest, find markets across the network |
 | [Quests](quests.md) | Daily, weekly and bonus quests for Mana |
 | [Skill tree & biomes](skilltree.md) | Crystal paths full of custom biomes |
-| [AI residents](residents.md) | Goblins and Shroomlings who talk, work and trade |
+| [AI residents](residents.md) | Goblins, Shroomlings and Sandlings who talk, work and trade |
 | [Forestlings](forestlings.md) | Forest elves who give you a blessing for Mana |
 | [Warpetts](warpetts.md) | Travel through flower networks, hatch eggs |
 | [Mobplates](mobplates.md) | Catch mobs and release them somewhere else |

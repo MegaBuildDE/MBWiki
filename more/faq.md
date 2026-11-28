@@ -200,7 +200,7 @@ Neue Biome entstehen nur in Gegenden, die noch niemand erkundet hat. Ein frisch 
 
 <summary>Sind die Bewohner mit „(KI)“ echte Spieler?</summary>
 
-Nein. Goblins und Shroomlinge mit „(KI)“ im Namen sind KI-Bewohner. Sie reden mit dir im Chat, arbeiten und handeln gegen Ruby. Mit `/ki` stellst du ein, was sie bei dir dürfen.
+Nein. Goblins, Shroomlinge und Sandlinge mit „(KI)“ im Namen sind KI-Bewohner. Sie reden mit dir im Chat, arbeiten und handeln gegen Ruby. Mit `/ki` stellst du ein, was sie bei dir dürfen.
 
 {% content-ref url="../sb/bewohner.md" %}
 [bewohner.md](../sb/bewohner.md)
