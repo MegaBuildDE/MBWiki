@@ -13,7 +13,7 @@ icon: house-user
 **Video: Deine Insel lebt** (1:23, mit Ton) – KI-Bewohner und Forestlinge, vorgestellt von Mala.
 {% endfile %}
 
-Auf den Inseln um dich herum wohnen **Goblins** und **Shroomlinge**, in der Wüste auch **[Sandlinge](#sandlinge-in-der-wüste)**. Sie bauen, ernten, schmieden, machen Pause, schlafen nachts – und reden mit dir im Chat.
+Auf den Inseln um dich herum wohnen **Goblins** und **Shroomlinge**, in der Wüste auch **[Sandlinge](#sandlinge-in-der-wüste)** und in Bergen und Schnee **[Zwerge](#zwerge-in-bergen-und-schnee)**. Sie bauen, ernten, schmieden, machen Pause, schlafen nachts – und reden mit dir im Chat.
 
 Über ihrem Kopf steht ein kurzer Name mit **„(KI)“**, zum Beispiel *Pip (KI)*. Bewohner sind keine Spieler. Fragst du sie, ob sie echt sind, sagen sie dir ehrlich, dass sie KI-Bewohner sind.
 
@@ -29,7 +29,7 @@ Bewohner verlassen ihre Insel nie und lassen sich nicht mitnehmen. Mit `/bewohne
 
 ## Was Bewohner tun
 
-Jeder Bewohner hat einen Beruf – Bauer, Grubenarbeiter, Schmied, Händler oder Kundiger (bei den Shroomlingen heißen sie Pilzgärtner, Gräber, Töpfer, Händler und Sporenkundige, bei den Sandlingen Oasengärtner, Sandgräber, Glasbläser, Händler und Dünenkundige). Am Posten hacken, ernten, hämmern oder graben sie, dazwischen sitzen sie, und nachts schlafen sie. Zu jeder Zeile im Chat machen sie einen kurzen Laut.
+Jeder Bewohner hat einen Beruf – Bauer, Grubenarbeiter, Schmied, Händler oder Kundiger (bei den Shroomlingen heißen sie Pilzgärtner, Gräber, Töpfer, Händler und Sporenkundige, bei den Sandlingen Oasengärtner, Sandgräber, Glasbläser, Händler und Dünenkundige, bei den Zwergen Bergbauer, Erzhauer, Schmied, Händler und Bergkundige). Am Posten hacken, ernten, hämmern oder graben sie, dazwischen sitzen sie, und nachts schlafen sie. Zu jeder Zeile im Chat machen sie einen kurzen Laut.
 
 ### Sandlinge in der Wüste
 
@@ -47,6 +47,20 @@ Sandlinge sind Verwandte der Goblins: Wüstenleute mit sandfarbener Haut und Kop
 
 * **Roten Sand** haben Sandlinge erst, wenn die Insel schon Tafelberge freigeschaltet hat (siehe [Skilltree](skilltree.md)).
 * **Sandstein und Glas** kaufst du bei ihnen nur. Ankaufen tun Bewohner beides nicht.
+
+### Zwerge in Bergen und Schnee
+
+Auf Inseln im **Gebirge** und in **Schnee & Eis** wohnen neben Goblins und Shroomlingen auch **Zwerge** – auf allen Biomen dieser beiden Pfade im [Skilltree](skilltree.md), dazu im **Hain** und auf den **Steinigen Gipfeln**. Etwa jede zweite neue Siedlung dort gehört ihnen, und auch Einsiedler können Zwerge sein. In einer Siedlung wohnt immer nur ein Volk.
+
+Zwerge sind ein kleines Bergvolk mit Bart und Umhang – brummig, aber treu. Sie reden wie Goblins, nennen sich aber immer Zwerge. Was sie arbeiten, verraten Hut, Helm, Schürze oder Bart.
+
+| Beruf | Erkennungszeichen | Was du bei ihnen bekommst |
+| ----- | ----------------- | ------------------------- |
+| **Bergbauer/Bergbäuerin** | Filzhut mit Feder | Kartoffeln, Leder, dazu Karotten im Gebirge und Süßbeeren im Schnee |
+| **Erzhauer/in** | Helm mit Grubenlampe | Eisen-, Kupfer- und Goldbarren, Kohle, Bruchtiefenschiefer |
+| **Schmied/in** | Lederschürze und Hammer | Eisen- und Kupferbarren |
+| **Händler/in** | brauner Bart, goldene Gürtelschnalle | die Ware der ganzen Siedlung |
+| **Bergkundige/r** | schneeweißer Bart | [Aufgaben](#preise-für-aufgaben-und-aufträge) wie Wegweiser und Wetter |
 
 ## Reden
 
@@ -161,7 +175,7 @@ Alle Ruby, die Spieler bei Bewohnern ausgeben, landen in der **Marktkasse** – 
 | Zeitauftrag: Eimer | Schmied | 2 |
 | Eigener Auftrag | | höchstens 40 |
 
-Bei den Shroomlingen heißen Bauer, Schmied und Kundige Pilzgärtner, Töpfer und Sporenkundige, bei den Sandlingen Oasengärtner, Glasbläser und Dünenkundige.
+Bei den Shroomlingen heißen Bauer, Schmied und Kundige Pilzgärtner, Töpfer und Sporenkundige, bei den Sandlingen Oasengärtner, Glasbläser und Dünenkundige. Bei den Zwergen heißen Bauer und Kundige Bergbauer und Bergkundige.
 
 ## Befehle
 

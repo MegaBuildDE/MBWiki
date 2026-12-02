@@ -200,7 +200,7 @@ New biomes only appear in areas nobody has explored yet. A freshly bought biome 
 
 <summary>Are the residents with "(KI)" real players?</summary>
 
-No. Goblins, Shroomlings and Sandlings with "(KI)" in their name – German for "AI" – are AI residents. They chat with you, work and trade for Ruby. With `/ki` you set what they may do around you.
+No. Goblins, Shroomlings, Sandlings and Dwarves with "(KI)" in their name – German for "AI" – are AI residents. They chat with you, work and trade for Ruby. With `/ki` you set what they may do around you.
 
 {% content-ref url="residents.md" %}
 [residents.md](residents.md)

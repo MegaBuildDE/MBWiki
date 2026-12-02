@@ -56,7 +56,7 @@ Das neue Biom erscheint in der nächsten Gegend, die du erkundest – mit neuen 
 | [ChestShops](chestshop.md) | Mit Schild und Kiste gegen Ruby handeln, Märkte im ganzen Netzwerk finden |
 | [Quests](quests.md) | Tages-, Wochen- und Bonusquests für Mana |
 | [Skilltree & Biome](skilltree.md) | Kristall-Pfade voller Custom-Biome |
-| [KI-Bewohner](bewohner.md) | Goblins, Shroomlinge und Sandlinge, die reden, arbeiten und handeln |
+| [KI-Bewohner](bewohner.md) | Goblins, Shroomlinge, Sandlinge und Zwerge, die reden, arbeiten und handeln |
 | [Forestlinge](forestlinge.md) | Waldelfen, die dir gegen Mana einen Segen schenken |
 | [Warpetts](warpetts.md) | Reisen über Blumen-Netze, Eier ausbrüten |
 | [Mobplates](mobplates.md) | Mobs einfangen und woanders wieder freisetzen |

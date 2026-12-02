@@ -13,7 +13,7 @@ icon: house-user
 **Video: Your island is alive** (1:23, with sound) – AI residents and Forestlings, introduced by Mala.
 {% endfile %}
 
-**Goblins** and **Shroomlings** live on the islands around you, and in the desert also **[Sandlings](#sandlings-in-the-desert)**. They build, harvest, forge, take breaks, sleep at night – and talk to you in chat.
+**Goblins** and **Shroomlings** live on the islands around you, in the desert also **[Sandlings](#sandlings-in-the-desert)**, and in the mountains and the snow **[Dwarves](#dwarves-in-the-mountains-and-the-snow)**. They build, harvest, forge, take breaks, sleep at night – and talk to you in chat.
 
 Above their heads is a short name with **“(KI)”** (German for AI), for example *Pip (KI)*. Residents aren't players. If you ask them whether they're real, they'll honestly tell you they're AI residents.
 
@@ -29,7 +29,7 @@ Residents never leave their island and can't be taken along. `/residents` shows 
 
 ## What residents do
 
-Every resident has a job – farmer, miner, smith, trader or sage (among the Shroomlings they're called mushroom gardener, digger, potter, trader and spore sage, among the Sandlings oasis gardener, sand digger, glassblower, trader and dune sage). At their post they hoe, harvest, hammer or dig; in between they sit down, and at night they sleep. With every line in chat they make a short sound.
+Every resident has a job – farmer, miner, smith, trader or sage (among the Shroomlings they're called mushroom gardener, digger, potter, trader and spore sage, among the Sandlings oasis gardener, sand digger, glassblower, trader and dune sage, among the Dwarves mountain farmer, ore hewer, smith, trader and mountain sage). At their post they hoe, harvest, hammer or dig; in between they sit down, and at night they sleep. With every line in chat they make a short sound.
 
 ### Sandlings in the desert
 
@@ -47,6 +47,20 @@ Sandlings are relatives of the Goblins: desert folk with sand-coloured skin and 
 
 * Sandlings only have **red sand** once the island has unlocked the badlands (see [Skill Tree](skilltree.md)).
 * You can only buy **sandstone and glass** from them. Residents don't buy either from you.
+
+### Dwarves in the mountains and the snow
+
+On islands in the **Mountains** and **Snow & Ice**, **Dwarves** live alongside the Goblins and Shroomlings – in every biome of these two paths in the [Skill Tree](skilltree.md), plus the **Grove** and the **Stony Peaks**. About every second new settlement there belongs to them, and hermits can be Dwarves too. A settlement is always home to just one people.
+
+Dwarves are a small mountain folk with beards and cloaks – grumpy, but loyal. They talk like Goblins, but always call themselves Dwarves. Their hat, helmet, apron or beard tells you their job.
+
+| Job | How to spot them | What you get from them |
+| --- | ---------------- | ---------------------- |
+| **Mountain farmer** | felt hat with a feather | Potatoes, leather, plus carrots in the mountains and sweet berries in the snow |
+| **Ore hewer** | helmet with a miner's lamp | Iron, copper and gold ingots, coal, cobbled deepslate |
+| **Smith** | leather apron and hammer | Iron and copper ingots |
+| **Trader** | brown beard, golden belt buckle | The goods of the whole settlement |
+| **Mountain sage** | snow-white beard | [Tasks](#prices-for-tasks-and-orders) like the guide and the weather |
 
 ## Talking
 
@@ -161,7 +175,7 @@ All the Ruby players spend with residents goes into the **market fund** – a si
 | Timed order: bucket | Smith | 2 |
 | Your own order | | at most 40 |
 
-Among the Shroomlings, farmers, smiths and sages are called mushroom gardeners, potters and spore sages; among the Sandlings, oasis gardeners, glassblowers and dune sages.
+Among the Shroomlings, farmers, smiths and sages are called mushroom gardeners, potters and spore sages; among the Sandlings, oasis gardeners, glassblowers and dune sages; among the Dwarves, mountain farmers and mountain sages.
 
 ## Commands
 
